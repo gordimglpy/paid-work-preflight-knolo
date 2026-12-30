@@ -1,0 +1,21 @@
+test_bool_cases (test_reconcile.Checks.test_bool_cases) ... ok
+test_conflicting (test_reconcile.Checks.test_conflicting) ... ok
+test_damage (test_reconcile.Checks.test_damage) ... ok
+test_duplicate (test_reconcile.Checks.test_duplicate) ... ok
+test_empty_ids (test_reconcile.Checks.test_empty_ids) ... ok
+test_invalid_damage (test_reconcile.Checks.test_invalid_damage) ... ok
+test_invalid_po (test_reconcile.Checks.test_invalid_po) ... ok
+test_invoice_conflicting (test_reconcile.Checks.test_invoice_conflicting) ... ok
+test_invoice_duplicate (test_reconcile.Checks.test_invoice_duplicate) ... ok
+test_invoice_hold (test_reconcile.Checks.test_invoice_hold) ... ok
+test_invoice_repeat (test_reconcile.Checks.test_invoice_repeat) ... ok
+test_negative_cases (test_reconcile.Checks.test_negative_cases) ... ok
+test_over (test_reconcile.Checks.test_over) ... ok
+test_partial (test_reconcile.Checks.test_partial) ... ok
+test_unknown_sku (test_reconcile.Checks.test_unknown_sku) ... ok
+test_unknown_units (test_reconcile.Checks.test_unknown_units) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.001s
+
+OK

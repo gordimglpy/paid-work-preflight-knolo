@@ -1,0 +1,2 @@
+# Damaged and accepted receiving quantities
+Fictional warehouse policy RD-2: distinguish physical received units, quarantined damaged units, and accepted units. Accepted units equal physical units minus quarantined units. An invoice line may be paid only up to accumulated accepted units, minus previously invoiced units for the same PO and SKU. Quarantined units require evidence and cannot count toward payable quantity.

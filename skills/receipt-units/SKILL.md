@@ -1,0 +1,2 @@
+# Receiving units and PO balance
+Fictional warehouse policy RU-1: normalize every recorded supplier case to the SKU's verified units_per_case before checking ordered balance. An unrecognized or nonpositive unit conversion holds the receipt. A receipt exceeding the outstanding quantity holds for buyer review, with no automatic inventory adjustment. Partial accepted quantities close only their own balance, not the whole purchase order.

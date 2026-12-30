@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "skills",
+      "objectId": "sha256-e6e266eedfdbd16a8b73ef396f3438f4c0b8a6c9f049eef6e682f540a819110f",
+      "kind": "chunk",
+      "excerpt": "source: skills/receipt-damage/SKILL.md\nlocator: lines 1-3\n\n# Damaged and accepted receiving quantities\nFictional warehouse policy RD-2: distinguish physical received units, quarantined damaged units, and accepted units. Accepted units equal physical units minus quarantined units. An invoice line may be paid only up to accumulated accepted units, minus previously invoiced units for the same PO and SKU. Quarantined units require evidence and cannot count toward payable quantity.",
+      "start": 0,
+      "end": 481,
+      "stateRoot": "sha256-6d0201e4352856506ca82655175a7009cca4a641178746cf38cd94bf2e466722",
+      "planRoot": "sha256-b7121d0840370a71ef4cbc79a9fd53bab11ba5762bbfe529bdf6699f4600013d",
+      "resultRoot": "sha256-86bee4559a271d4d6cb9a83a1ab0fdfb3c274d0e059bd07ff18b7c29b870f5b0",
+      "receiptId": "qr_470f7ff0740947c8b701c095",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "skills",
+      "receiptId": "qr_470f7ff0740947c8b701c095",
+      "stateRoot": "sha256-6d0201e4352856506ca82655175a7009cca4a641178746cf38cd94bf2e466722",
+      "planRoot": "sha256-b7121d0840370a71ef4cbc79a9fd53bab11ba5762bbfe529bdf6699f4600013d",
+      "resultRoot": "sha256-86bee4559a271d4d6cb9a83a1ab0fdfb3c274d0e059bd07ff18b7c29b870f5b0",
+      "match": "all"
+    }
+  ]
+}

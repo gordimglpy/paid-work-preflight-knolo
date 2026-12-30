@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "skills",
+      "objectId": "sha256-6bfc1892d73033f6cdbe386f8da552cb100f355f41913b2f6b5faa3ce2304d01",
+      "kind": "chunk",
+      "excerpt": "source: skills/receipt-duplicate/SKILL.md\nlocator: lines 1-5\n\n# Receiving note identity and duplicate detection\nFictional warehouse policy RI-3: receipt_id identifies a receiving event. Repeating an identical event is an idempotent replay and must not increase accepted units. Repeating an existing receipt_id with different contents holds for reconciliation; it must not overwrite or increment the posted quantity. Receipt identity is independent of shipment date and SKU.\n\nFictional warehouse policy RI-3 also applies to invoice event identity: a nonblank invoice_id cannot be applied twice. Same identifier and unchanged SKU/quantity means replay, changed SKU/quantity means hold. Blank receipt or invoice identities hold before ledger mutation.",
+      "start": 0,
+      "end": 748,
+      "stateRoot": "sha256-6d0201e4352856506ca82655175a7009cca4a641178746cf38cd94bf2e466722",
+      "planRoot": "sha256-7256793e164d2a0008f99a35566172ca6909096e0a27ab5afe2a8af5ad53e98f",
+      "resultRoot": "sha256-541a6fb30acfe8d744d8fc406b5029bb117f8265b3e485c93d48ddd2d6f5b2e6",
+      "receiptId": "qr_6bd981ee66114e4e9e30e1da",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "skills",
+      "receiptId": "qr_6bd981ee66114e4e9e30e1da",
+      "stateRoot": "sha256-6d0201e4352856506ca82655175a7009cca4a641178746cf38cd94bf2e466722",
+      "planRoot": "sha256-7256793e164d2a0008f99a35566172ca6909096e0a27ab5afe2a8af5ad53e98f",
+      "resultRoot": "sha256-541a6fb30acfe8d744d8fc406b5029bb117f8265b3e485c93d48ddd2d6f5b2e6",
+      "match": "all"
+    }
+  ]
+}

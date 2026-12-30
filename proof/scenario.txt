@@ -1,0 +1,9 @@
+Receipt(rid='IN-1', sku='A', cases=3, damaged_units=4) ('POST', 'RD-2') accepted 26
+Receipt(rid='IN-1', sku='A', cases=3, damaged_units=4) ('REPLAY', 'RI-3') accepted 26
+Receipt(rid='IN-1', sku='A', cases=4, damaged_units=0) ('HOLD', 'RI-3') accepted 26
+Receipt(rid='IN-2', sku='A', cases=8, damaged_units=0) ('HOLD', 'RU-1') accepted 26
+invoice I1 30 ('HOLD', 'RD-2') invoiced 0
+invoice I1 26 ('PAYABLE', 'RD-2') invoiced 26
+invoice I1 26 ('REPLAY', 'RI-3') invoiced 26
+invoice I1 25 ('HOLD', 'RI-3') invoiced 26
+invoice I2 1 ('HOLD', 'RD-2') invoiced 26
